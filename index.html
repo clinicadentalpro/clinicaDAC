@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Clínica Odontológica DAC - Odontología de excelencia en Formosa">
+    <title>Clínica Odontológica DAC | Formosa</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --navy: #0a2540;
+            --aqua: #00c4b4;
+        }
+        * { font-family: 'Inter', system_ui, sans-serif; }
+        
+        .hero-bg {
+            background: linear-gradient(rgba(10, 37, 64, 0.85), rgba(10, 37, 64, 0.85)), 
+                        url('https://picsum.photos/id/1015/2000/1200') center/cover no-repeat;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 25px 50px -12px rgb(0 196 180 / 0.18);
+        }
+        
+        .floating-whatsapp {
+            animation: float 3s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-12px); }
+        }
+    </style>
+</head>
+<body class="bg-white text-[#0a2540]">
+
+    <!-- NAVBAR -->
+    <nav class="bg-white border-b sticky top-0 z-50 shadow-sm">
+        <div class="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
+            <div class="flex items-center gap-x-3">
+                <div class="w-11 h-11 bg-[#00c4b4] rounded-3xl flex items-center justify-center text-white text-3xl">
+                    <i class="fa-solid fa-tooth"></i>
+                </div>
+                <span class="text-3xl font-bold tracking-tight">Clínica DAC</span>
+            </div>
+
+            <div class="hidden md:flex items-center gap-x-8 text-base font-medium">
+                <a href="#servicios" class="hover:text-[#00c4b4] transition-colors">Servicios</a>
+                <a href="#reseñas" class="hover:text-[#00c4b4] transition-colors">Reseñas</a>
+                <a href="#contacto" class="hover:text-[#00c4b4] transition-colors">Contacto</a>
+            </div>
+
+            <div>
+                <button onclick="openBookingModal()" 
+                        class="px-7 py-3.5 bg-[#0a2540] hover:bg-[#00c4b4] text-white rounded-3xl font-semibold flex items-center gap-x-2 transition-all">
+                    <i class="fa-solid fa-calendar"></i>
+                    Reservar Turno
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section id="hero" class="hero-bg text-white min-h-screen flex items-center">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="max-w-2xl">
+                <h1 class="text-6xl md:text-7xl font-bold leading-tight tracking-tighter">
+                    Tu sonrisa,<br>nuestra prioridad
+                </h1>
+                <p class="mt-6 text-xl md:text-2xl text-white/90">
+                    Atención odontológica de excelencia con tecnología de vanguardia y un trato humano y cercano.
+                </p>
+                <div class="mt-10 flex flex-wrap gap-4">
+                    <button onclick="openBookingModal()" 
+                            class="px-8 py-5 bg-[#00c4b4] hover:bg-white hover:text-[#0a2540] text-white text-lg font-semibold rounded-3xl flex items-center gap-x-3 transition-all">
+                        <i class="fa-solid fa-calendar-check"></i>
+                        Reservar Turno Online
+                    </button>
+                    <a href="https://wa.me/543705394444" target="_blank"
+                       class="px-8 py-5 border-2 border-white/80 hover:bg-white hover:text-[#0a2540] text-white text-lg font-semibold rounded-3xl flex items-center gap-x-3 transition-all">
+                        <i class="fa-brands fa-whatsapp"></i>
+                        Hablar por WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICIOS -->
+    <section id="servicios" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-5xl font-bold">Nuestros Servicios</h2>
+                <p class="mt-4 text-gray-600 text-lg">Tratamientos modernos con los más altos estándares</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="card-hover bg-white border border-gray-100 rounded-3xl p-8">
+                    <div class="text-5xl mb-6">🦷</div>
+                    <h3 class="text-2xl font-semibold mb-2">Odontología General</h3>
+                    <p class="text-gray-600">Limpiezas, empastes, prevención y diagnóstico digital.</p>
+                </div>
+                <div class="card-hover bg-white border border-gray-100 rounded-3xl p-8">
+                    <div class="text-5xl mb-6">✨</div>
+                    <h3 class="text-2xl font-semibold mb-2">Estética Dental</h3>
+                    <p class="text-gray-600">Blanqueamiento, carillas y diseño de sonrisa.</p>
+                </div>
+                <div class="card-hover bg-white border border-gray-100 rounded-3xl p-8">
+                    <div class="text-5xl mb-6">👄</div>
+                    <h3 class="text-2xl font-semibold mb-2">Ortodoncia Invisible</h3>
+                    <p class="text-gray-600">Alineadores transparentes (Invisalign y similares).</p>
+                </div>
+                <div class="card-hover bg-white border border-gray-100 rounded-3xl p-8">
+                    <div class="text-5xl mb-6">🔩</div>
+                    <h3 class="text-2xl font-semibold mb-2">Implantes Dentales</h3>
+                    <p class="text-gray-600">Implantes y rehabilitación oral completa.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- RESEÑAS -->
+    <section id="reseñas" class="py-24 bg-[#0a2540] text-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-5xl font-bold">Lo que dicen nuestros pacientes</h2>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Testimonio nuevo -->
+                <div class="bg-white/10 backdrop-blur-md rounded-3xl p-8">
+                    <div class="flex text-[#00c4b4] mb-6 text-2xl">★★★★★</div>
+                    <p class="text-lg leading-relaxed">"Excelente odontólogo como profesional y persona. Muy recomendable."</p>
+                    <div class="mt-8 flex items-center gap-3">
+                        <div class="w-12 h-12 bg-gray-300 rounded-2xl overflow-hidden"></div>
+                        <div>
+                            <p class="font-semibold">Mirta Ríos</p>
+                            <p class="text-sm text-white/70">Paciente</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Puedes agregar más reseñas aquí -->
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACTO + MAPA -->
+    <section id="contacto" class="py-24 bg-[#f8f9fa]">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-12 gap-16 items-center">
+                <div class="md:col-span-5">
+                    <h2 class="text-5xl font-bold mb-8">Ubicación</h2>
+                    
+                    <div class="space-y-8">
+                        <div class="flex gap-6">
+                            <i class="fa-solid fa-location-dot text-4xl text-[#00c4b4]"></i>
+                            <div>
+                                <p class="font-semibold text-xl">Maipú 1117</p>
+                                <p class="text-gray-600">P3600NPT • Formosa, Argentina</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex gap-6">
+                            <i class="fa-solid fa-phone text-4xl text-[#00c4b4]"></i>
+                            <div>
+                                <a href="tel:3705394444" class="font-semibold text-3xl hover:text-[#00c4b4]">(3705) 39-4444</a>
+                            </div>
+                        </div>
+                        
+                        <div class="flex gap-6">
+                            <i class="fa-brands fa-whatsapp text-4xl text-[#00c4b4]"></i>
+                            <div>
+                                <a href="https://wa.me/543705394444" target="_blank" class="font-semibold text-3xl text-[#00c4b4] hover:underline">(3705) 39-4444</a>
+                                <p class="text-sm text-gray-500">Respuesta rápida por WhatsApp</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Mapa con enlace directo -->
+                <div class="md:col-span-7">
+                    <a href="https://maps.app.goo.gl/HujwoGgUCJW1f32x9" target="_blank" class="block rounded-3xl overflow-hidden shadow-xl border border-gray-200 hover:shadow-2xl transition-shadow">
+                        <img src="https://picsum.photos/id/1015/800/460" alt="Ubicación Clínica Odontológica DAC" class="w-full">
+                        <div class="bg-white p-4 flex items-center justify-center gap-3 text-[#00c4b4] font-medium">
+                            <i class="fa-solid fa-map-marker-alt"></i>
+                            Ver en Google Maps - Clínica Odontológica DAC
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BOTÓN FLOTANTE WHATSAPP -->
+    <a href="https://wa.me/543705394444" target="_blank"
+       class="floating-whatsapp fixed bottom-8 right-8 bg-[#00c4b4] text-white w-16 h-16 rounded-3xl flex items-center justify-center shadow-2xl text-4xl z-50 hover:scale-110 transition-all">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- MODAL DE RESERVA (Mejorado) -->
+    <div id="booking-modal" class="hidden fixed inset-0 bg-black/70 z-[9999] flex items-center justify-center">
+        <div class="bg-white rounded-3xl max-w-md w-full mx-4 overflow-hidden">
+            <div class="px-8 py-6 border-b flex justify-between items-center">
+                <h3 class="text-2xl font-bold">Reservar Turno</h3>
+                <button onclick="closeBookingModal()" class="text-4xl text-gray-400 hover:text-black">×</button>
+            </div>
+            <div class="p-8 space-y-6">
+                <p class="text-center text-gray-600">Completa tus datos y te contactaremos por WhatsApp para confirmar.</p>
+                
+                <button onclick="simulateBooking()" 
+                        class="w-full py-6 bg-[#0a2540] text-white rounded-3xl font-semibold text-lg hover:bg-[#00c4b4] transition-all">
+                    Confirmar Reserva vía WhatsApp
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function openBookingModal() {
+            document.getElementById('booking-modal').classList.remove('hidden');
+            document.getElementById('booking-modal').classList.add('flex');
+        }
+        
+        function closeBookingModal() {
+            document.getElementById('booking-modal').classList.add('hidden');
+            document.getElementById('booking-modal').classList.remove('flex');
+        }
+        
+        function simulateBooking() {
+            alert("✅ ¡Reserva solicitada con éxito!\n\nTe contactaremos por WhatsApp en breve.");
+            closeBookingModal();
+        }
+        
+        // Cerrar modal con tecla Escape
+        document.addEventListener('keydown', function(e) {
+            if (e.key === "Escape") closeBookingModal();
+        });
+    </script>
+</body>
+</html>
